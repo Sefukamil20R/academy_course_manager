@@ -105,4 +105,4 @@ Optional enhancements included:
 
 ## Mock Data
 
-The app uses mock data for courses, units, and parts. No backend is required.
+The app uses mock data for courses, units, and parts.
